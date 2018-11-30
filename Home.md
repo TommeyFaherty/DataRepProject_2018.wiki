@@ -24,6 +24,8 @@ The popular page shows the top 3 posts with the most amount of likes in order fr
 likes cannot be added to posts on this page as it is strictly for viewing the posts and not for engaging with the comments in anyway. 
 If you wish to like,delete or edit the comment you can return to the List page by clicking the button under the Header of the page.
 
+OTHER DETAILS
+=============
 All pages can be accessed by clicking on the buttons under the header except for the edit page which requires you to click on the "edit" button on a comment.
 This is because this feature requires you to already have a post you wish to edit, so is tied in with the comment as a button.
 On the popular page if two comments have the same amount of likes they will be ordered by whichever comment was there first.
